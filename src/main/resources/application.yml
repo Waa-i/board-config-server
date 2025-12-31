@@ -1,0 +1,7 @@
+server:
+  port: 9000
+
+# config server
+spring:
+  config:
+    import: optional:file:./application-secret.yml
